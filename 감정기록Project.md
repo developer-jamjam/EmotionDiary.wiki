@@ -28,5 +28,5 @@
 ![MyHeader](https://user-images.githubusercontent.com/84135850/224479388-6d3bacab-6506-49e8-addf-31c1b574843d.JPG)
 
 - Header를 생성하는 Component leftChild, headText, rightChild 인자값으로 받아 Header를 그린다.
-- 
+
 
