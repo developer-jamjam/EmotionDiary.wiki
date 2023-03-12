@@ -1,6 +1,6 @@
 # 2023_03_08 : New 화면 구현 & Edit 화면 구현
  
-### New화면과 Edit 화면은 거의 동일하므로 Components 폴더에 DiaryEditor.js 생성 후 import 하도록 구현 
+### New화면과 Edit 화면은 거의 동일 Components 폴더에 DiaryEditor.js 생성 후 import 하도록 구현 
 ### Edit => useEffect() 사용 Edit에서 넘어오는 인자값 isEdit, originData 값이 바뀔때마다 바뀔 수 있도록 Setting 
 ### 1. Header 구현 
 ![new_page_h](https://user-images.githubusercontent.com/84135850/224527809-6255d610-2a42-40e5-893c-3fe16eb7fd32.JPG)
