@@ -22,6 +22,7 @@
 - [dummyData] - **Home.js**
   - useContext() 활용하여 data를 공급 받는다. 
   - 상단의 header Button에 따라 Month가 이동하고 그에 따라 data가 해당 Month에 맞게 표시될 수 있게 하기위해 useEffect() 사용
+
   ![Home_useEffect](https://user-images.githubusercontent.com/84135850/224523683-c71b5e8f-239f-466d-a678-644b2a1b4f64.JPG)
   - if 사용이유 => 시간이 소요되는 작업이므로 diaryList가 비어있을시엔 동작하지 않도록 구현 
 - [List]
