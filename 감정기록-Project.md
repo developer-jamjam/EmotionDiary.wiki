@@ -14,6 +14,17 @@
 - 작성 된 날짜 순으로 filter , 감정점수에 따라 filter 가능하고
 - 기록 된 감정을 수정 할 수 있는 나만의 감정기록Diary
 
+## Project 기초 Setting
+
+### [useReducer] 
+#### - useReducer 선언 및 dispatch 설정 
+![project_1](https://user-images.githubusercontent.com/84135850/224527306-f0bd64e9-5838-4b52-a6cb-124b88f64628.JPG)
+#### - reducer 함수 생성
+![project_2](https://user-images.githubusercontent.com/84135850/224527218-261e9350-38b9-4971-bc67-194654597ecf.JPG)
+
+### [useContext] -  Context를 생성하고 Provider로 공급
+![project_3](https://user-images.githubusercontent.com/84135850/224527354-e14bb997-f8db-4fdf-94bd-5e8d05e48aff.JPG)
+
 ## Project 공통 Component 
 
 ### [MyButton] 
