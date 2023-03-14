@@ -70,7 +70,7 @@
      }
      if (targetDiary) { // useState() 사용하여 받아온 값을 넣어준다. const [originData, setOriginData] = useState();
        setOriginData(targetDiary);
-     } else { // id가 잘못 전달 되었을 때 useNavigate()사용하여 Home로 보내주도록 구현, 뒤로가기 해도 잘못된 id값이 넘어온 상세페이지로는 다시 갈 수 없게 구현  
+     } else { // id가 잘못 전달 되었을 때 useNavigate()사용하여 Home로 보내주도록 구현, 뒤로가기 해도 잘못된 id값이 넘어온 페이지로는 다시 갈 수 없게 구현  
        navigate('/',{ replace: true}); 
      }
    },[id,diaryList] )
