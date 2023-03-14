@@ -1,7 +1,7 @@
 # 2023_03_08 : New 화면 구현 & Edit 화면 구현
  
 ### New화면과 Edit 화면은 거의 동일 Components 폴더에 DiaryEditor.js 생성 후 import 하도록 구현 
-### Edit => useEffect() 사용 Edit에서 넘어오는 인자값 isEdit, originData 값이 바뀔때마다 바뀔 수 있도록 Setting 
+## [DiaryEditor.js] 
 ### 1. Header 구현 
 ![new_page_h](https://user-images.githubusercontent.com/84135850/224527809-6255d610-2a42-40e5-893c-3fe16eb7fd32.JPG)
 ![edit_h](https://user-images.githubusercontent.com/84135850/224528076-7f77f77d-3726-4a89-a829-48d5da41cc91.JPG)
@@ -52,3 +52,30 @@
       - useContext() 사용 DiaryDispatchContext에서 Provider로 공급하는 onCreate , onEdit 을 받아와 window.confirm 값이 true 일때와 false일때의 동작을 구현
       - window.confirm값이 true =>  **New 화면** : ``` onCreate(date, content, emotion); ```  **Edit화면** : ```onEdit(originData.id, date, content, emotion);```
       - onCreate or onEdit 이후 Home화면으로 돌아가도록 구현 useNavigete()사용 , ``` { replace:true } ```  옵션을 주어 뒤로가기 했을때 다시 해당 Page로 진입하지 못하도록 구현  
+
+## [New.js]
+   ![new_js](https://user-images.githubusercontent.com/84135850/224993772-6b496072-cd7c-4e48-b6e0-97739fa24eab.JPG)
+  - DiaryEditor.js Import해준다. 
+
+## [Edit.js]
+  - path variable을 받을 수 있게 App.js 에서 설정 해준다. `<Route path='/edit/:id' element={<Edit />} />`
+  - path variable을 Edit.js 에서 받아와 사용할 수 있게 useParams()사용 **Edit.js**  `const {id} = useParams();`
+  - useContext() 사용 DiaryStateContext에서 공급하는 값을 diaryList라는 변수에 넣어준다.
+  - useEffect()사용하여 useParams()로 받은 id 의 값과 일치하는 data를 diaryList에서 찾아오도록 구현
+
+  ```js
+   useEffect(()=> {
+     if (diaryList.length >= 1) { 
+       const targetDiary = diaryList.find((it)=> parseInt(it.id) === parseInt(id));
+     }
+     if (targetDiary) { // useState() 사용하여 받아온 값을 넣어준다. const [originData, setOriginData] = useState();
+       setOriginData(targetDiary);
+     } else { // id가 잘못 전달 되었을 때 useNavigate()사용하여 Home로 보내주도록 구현, 뒤로가기 해도 잘못된 id값이 넘어온 상세페이지로는 다시 갈 수 없게 구현  
+       navigate('/',{ replace: true}); 
+     }
+   },[id,diaryList] )
+  ```
+  - originData에 값이 있을때만 DiaryEditor를 render하도록 구현 하며 Prop으로 isEdit과 originData를 전달 해준다. 
+  - ` {originData && <DiaryEditor isEdit={true} originData={originData} />} `
+![edit_js](https://user-images.githubusercontent.com/84135850/225004711-355d9462-7a04-4df9-96db-e8b3fdd2c341.JPG)
+
