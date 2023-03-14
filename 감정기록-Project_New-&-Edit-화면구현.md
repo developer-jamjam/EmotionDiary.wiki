@@ -16,6 +16,10 @@
 - [Date Select]
   - **New 화면**
     - useState 사용하여 값 Setting 및 Change 할 수 있도록 구현 , 화면 진입시 현재날짜 Setting 되어 표시되도록 구현 
+    ```js
+      const [date, setDate] = useState(getStringDate(new Date()));
+      //날짜Date를 받아 yyyy-mm-dd 형식으로 반환해주는 함수 getStringDate import하여 값을 Setting
+    ```
   - **Edit 화면**
     - 수정Button을 누른 날짜로 Setting 되어 표시 되도록 구현 
   - ``` <input className="input_date" type="date" value={date} onChange={(e)=>setDate(e.target.value)} /> ```
