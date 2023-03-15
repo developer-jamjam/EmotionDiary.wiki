@@ -12,3 +12,12 @@
     } // isEdit이 true일때 삭제하기 button 보이도록 구현
    />
   ```
+
+### LocalStorage 감정기록 데이터베이스로 사용하기 [App.js]
+  - Web Storage API LocalStorage 사용 
+  - 브라우저에서 key/value쌍으로 저장하는 것 
+  - LocalStorage 객체 저장 시 ` JSON.stringify()`사용하여 저장 꺼내올때는 `JSON.parse()`
+  - dummyData 제거 
+  - 일기 Data가 변경되는 로직을 처리하는 reducer 에서 newState가 변화할때 마다 localStorage에 넣어주도록 구현 
+  - useEffect() 사용하여 마운트 될 때 localStorage에서 꺼내와서 render하도록 구현 
+  
