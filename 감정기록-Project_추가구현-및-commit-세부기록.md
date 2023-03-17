@@ -1,4 +1,4 @@
-# 2023_03_15  
+# 2023_03_15 
 ### Edit.js _ [header] 삭제Button 추가 
 ![image](https://user-images.githubusercontent.com/84135850/225284219-e6b9a54e-4f10-4605-b2ac-135d2488584a.png)
 
@@ -12,7 +12,7 @@
     } // isEdit이 true일때 삭제하기 button 보이도록 구현
    />
   ```
-
+# 2023_03_17
 ### LocalStorage 감정기록 데이터베이스로 사용하기 [App.js]
   - Web Storage API LocalStorage 사용 
   - 브라우저에서 key/value쌍으로 저장하는 것 
