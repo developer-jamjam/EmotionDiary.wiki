@@ -21,3 +21,8 @@
   - 일기 Data가 변경되는 로직을 처리하는 reducer 에서 newState가 변화할때 마다 localStorage에 넣어주도록 구현 
   - useEffect() 사용하여 마운트 될 때 localStorage에서 꺼내와서 render하도록 구현 
   
+# 2023_03_17
+### Component최적화
+  - 불필요한 리렌더링을 막기 위해 useCallBack() , React.memo()를 사용하여 최적화 작업 진행 
+### DiaryEditor.js 수정
+  - 수정하기 Button Click하여 진입시 하단 Button text 변경 
