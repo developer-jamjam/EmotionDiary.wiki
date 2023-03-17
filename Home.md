@@ -1,5 +1,7 @@
 # 감정기록 Project 
 
+[감정기록_배포Link](https://404-emotion-diary.web.app/)
+
 [감정기록_Intro](https://github.com/developer-jamjam/EmotionDiary/wiki/%EA%B0%90%EC%A0%95%EA%B8%B0%EB%A1%9D-Project)
 
 [감정기록_Home화면구현](https://github.com/developer-jamjam/EmotionDiary/wiki/%EA%B0%90%EC%A0%95%EA%B8%B0%EB%A1%9D-Project_Home%ED%99%94%EB%A9%B4%EA%B5%AC%ED%98%84)
