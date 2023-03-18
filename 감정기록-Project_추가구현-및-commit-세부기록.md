@@ -26,3 +26,16 @@
   - 불필요한 리렌더링을 막기 위해 useCallBack() , React.memo()를 사용하여 최적화 작업 진행 
 ### DiaryEditor.js 수정
   - 수정하기 Button Click하여 진입시 하단 Button text 변경 
+### 배포 준비
+  - index.html 수정 `<head>` 영역 title 및 description 수정 
+  - public폴더 favicon.ico 변경
+  - useEffect() 사용하여 페이지 이동 시 상단의 title변경 되도록 구현
+  - localStorage에서 받아온 Data의 length가 1보다 작을때의 처리 작업 진행 [App.js]
+
+# 2023_03_18
+### Final
+  - firebase사용 하여 배포
+  - Open Graph 설정
+  - Main.js => Main페이지 구현, Main페이지구현에 따른 경로 수정
+  - Sweetalert2사용하여 Alert창 커스터마이징
+
